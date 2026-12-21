@@ -39,7 +39,7 @@ app.get('/api/taches', (req, res) => {
   res.json(resultats);
 });
 
-// GET /api/taches/:id - Détail d'une tâche
+// GET /api/taches/:id - Détail 
 app.get('/api/taches/:id', (req, res) => {
   const tache = taches.find(t => t.id === req.params.id);
   if (!tache) return res.status(404).json({ error: 'Tâche introuvable' });
