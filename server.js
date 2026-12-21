@@ -1,6 +1,6 @@
 const express = require('express');
 const cors = require('cors');
-
+// Serveur REST API pour CampusPlanner
 const app = express();
 app.use(cors());
 app.use(express.json());
